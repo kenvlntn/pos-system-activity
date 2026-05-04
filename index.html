@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Foods POS - Canteen Vibe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="pos-wrapper">
+        <header class="canteen-header">
+            <h1 class="canteen-title">🍟 STREET FOODS CANTEEN 🍢</h1>
+            <p class="canteen-subtitle">Prices are shown below. Order your favorites!</p>
+        </header>
+
+        <section class="menu-display-section">
+            <ul id="menu-tag-list" class="menu-tag-list">
+            </ul>
+        </section>
+
+        <section class="order-management-section">
+            <div class="section-header">
+                <h2>Current Order</h2>
+                <button id="add-item-btn" class="btn btn-primary">
+                    <span class="btn-icon">+</span> Add a food item
+                </button>
+            </div>
+
+            <div id="order-container" class="order-items-grid">
+            </div>
+        
+            <div class="summary-section">
+                <div class="total-bar">
+                    <span class="total-label">Grand Total:</span>
+                    <span class="total-amount"><span id="total-price">0</span> pesos</span>
+                </div>
+                
+                <div class="payment-interface">
+                    <div class="cash-input-group">
+                        <label for="cash-input" class="visually-hidden">Cash Amount</label>
+                        <input type="number" id="cash-input" class="form-control" placeholder="Cash Received (PHP)">
+                    </div>
+                    <button id="pay-btn" class="btn btn-success">
+                        PAY NOW!
+                    </button>
+                </div>
+
+                <div id="change-display" class="change-callout hidden">
+                    <h3>Your Change</h3>
+                    <div class="change-box">
+                        <span id="change-amount">0</span> pesos
+                    </div>
+                    <p class="change-message">Thank you for your order!</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
